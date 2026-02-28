@@ -14,7 +14,7 @@
 
 ## Технологии
 - Python  
-- Django (≈ 2.5)  
+- Django 5.2.5
 - Django ORM  
 - SQLite / PostgreSQL  
 - OAuth (Google)  
